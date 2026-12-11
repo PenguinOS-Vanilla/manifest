@@ -188,8 +188,8 @@
   <project path="device/qcom/sepolicy_vndr" name="Project-PenguinOS/device_qcom_sepolicy_vndr" remote="penguin" revision="celerity" />
   <project path="external/jemalloc_new" name="Project-PenguinOS/android_external_jemalloc-new" remote="penguin" revision="celerity" />
   <project path="tools/extract-utils" name="Project-PenguinOS/android_tools_extract-utils" remote="penguin" revision="celerity" />
-  <project path="vendor/qcom/common" name="Project-PenguinOS/vendor_qcom_common" remote="penguin" revision="celerity" />
-  <project path="vendor/qcom/opensource/thermal-hal" name="Project-PenguinOS/android_hardware_qcom_thermal" remote="penguin" revision="celerity" />
+  <project path="vendor/qcom/common" name="vendor_qcom_common" remote="keosh" revision="celerity" />
+  <project path="vendor/qcom/opensource/thermal-hal" name="android_hardware_qcom_thermal" remote="keosh" revision="celerity" />
   <project path="vendor/qcom/opensource/usb" name="Project-PenguinOS/android_vendor_qcom-opensource_usb" remote="penguin" revision="celerity" />
 
   <!-- NTFS -->
